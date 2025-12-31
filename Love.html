@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>To Ro7y Yasmine ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* عشان المحتوى يبدأ من فوق */
+            overflow-y: auto; /* يسمح بالscroll */
+            padding: 20px;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            max-width: 700px;
+            width: 100%;
+            text-align: center;
+            display: none;
+            position: relative;
+        }
+        h1 {
+            color: #e91e63;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #444;
+            text-align: right;
+        }
+        .hearts {
+            font-size: 22px;
+            margin-top: 20px;
+        }
+
+        .heart {
+            position: absolute;
+            color: #e91e63;
+            font-size: 24px;
+            animation: float 6s infinite;
+            opacity: 0.8;
+        }
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) scale(0.5);
+                opacity: 0;
+            }
+            50% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-50px) scale(1);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h1>To Ro7y Yasmine ❤️</h1>
+
+    <p>
+        اهلا وسهلا بيكي يا سو عندي رساله مهمه ليكي جدا يا حببتي ❤️<br><br>
+        اول حاجه بحبك جدا انتي اغلي شخصيه في حياتي دلوقتي، هفضل جنبك سندك
+        و في ضهرك دايما، بحب اشوفك مبسوطه و مرتاحه و سعيده دايما يا حببتي،
+        ببقي مرتاح لما بشوفك كده و ده اللي بسعى ليه دايما.<br><br>
+        يا روحي يا غاليه عليا يا حببتي، انتي الحته الحنينه المسكره
+        الطريه الملبن 😉 اللي في حياتي، اللي دايما بهرب ليها
+        عشان افصل معاها من اللي بيحصل ليا.<br><br>
+        لو اخترعو اسم جديد للقمر هيبقي اسمك، الكوكب ليه قمر
+        و انا ليا قمري اللي هو انتي.<br><br>
+        هفضل معاكي عالطول، احلا حاجه هنهي بيها السنه
+        انك لسه في حياتي، و احلا حاجه هبدأ بيها السنه
+        انتي يا روحي.<br><br>
+        انا بحبك و هفضل احبك حتي لو الظروف زادت و جت عليا،
+        هفضل عبدالله اللي يسندك.<br><br>
+        اوعي تنسيني في يوم يا حببتي، لانك مش هتتنسي ابدا يا روحي.
+        احب اختم السنه بمسدج ليكي يا حببتي ❤️<br><br>
+        و تذكري تحت اي سماء و فوق اي ارض هفضل احبك
+        يا اغلي سو في دنيتي ❤️
+    </p>
+
+    <div class="hearts">
+        ❤️❤️❤️❤️❤️❤️❤️
+    </div>
+</div>
+
+<script>
+    let password = prompt("من فضلك أدخل كلمة السر:");
+
+    if (password === "2212007") {
+        document.getElementById("content").style.display = "block";
+        createHearts();
+    } else {
+        alert("غلط يا روحي حاولي تاني بحبك ❤️");
+        document.body.innerHTML = "";
+    }
+
+    function createHearts() {
+        for(let i=0; i<30; i++) {
+            let heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.style.left = Math.random() * window.innerWidth + "px";
+            heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+            heart.style.fontSize = (16 + Math.random() * 24) + "px";
+            heart.innerText = "❤️";
+            document.body.appendChild(heart);
+        }
+    }
+</script>
+
+</body>
+</html>
